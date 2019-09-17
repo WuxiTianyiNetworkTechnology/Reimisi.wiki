@@ -1,4 +1,4 @@
-Effective date: September 11, 2019
+Effective date: September 16, 2019
 
 MirinBakery ("us", "we", or "our") operates the MirinBakery mobile application (hereinafter referred to as the "Service").
 
